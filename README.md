@@ -1,7 +1,7 @@
-# Clash Royale v1.0.0 Client
+# Clash of Clans v1.70 Client
 *Disclaimer: AI was used to create this repo. Mostly the reason why I'm making this open source*
 
-The original Clash Royale v1.0.0 iOS game, running on Windows and Linux through High Level Emulation via Dynarmic
+The original Clash of Clans v1.70 iOS game, running on Windows and Linux through High Level Emulation via Dynarmic
 Native iOS API calls are translated to Windows/Linux equivelants at runtime. Runs functionally 1 to 1 with the 
 original iOS client (please report any bugs you find in the issues tab).
 
@@ -9,7 +9,7 @@ original iOS client (please report any bugs you find in the issues tab).
 
 ## Quick start
 
-1. Start a server (May it be by Clash Royale v1.0.0 Server repo, or a different server)
+1. Start a server (May it be by Clash of Clans v1.70 Server repo, or a different server)
 2. Run the client:
    - **Windows:** `Run-Client.bat`
    - **Linux:** `./run_client.sh`
@@ -34,7 +34,7 @@ Deleting a save folder loses access to its account (the account stays on the ser
 
 ## Linux
 
-The included `bin/ClashRoyaleHLE` was built on WSL Ubuntu 26.04 and needs the SDL2, OpenGL and FFmpeg 8 (libavformat 62)
+The included `bin/ClashofClansHLE` was built on WSL Ubuntu 26.04 and needs the SDL2, OpenGL and FFmpeg 8 (libavformat 62)
 libraries. `run_client.sh` tells you when it cannot start on your system; then build it for your computer:
 
 ```bash
@@ -62,8 +62,8 @@ deeply nested folders because of the Windows path length limit.
 
 | Folder | Contents |
 | --- | --- |
-| `bin/` | `ClashRoyaleHLE.exe` (Windows), `ClashRoyaleHLE` (Linux), and the `launch.bat` / `launch.sh` scripts the launchers use |
-| `game/` | The original game: `library` (the iOS executable, called "Clash Royale" inside IPA) and `res/` (game assets) |
+| `bin/` | `ClashofClansHLE.exe` (Windows), `ClashofClansHLE` (Linux), and the `launch.bat` / `launch.sh` scripts the launchers use |
+| `game/` | The original game: `library` (the iOS executable, called "Clash of Clans" inside IPA) and `res/` (game assets) |
 | `players/` | Player saves |
 | `source/` | The client's source code: `src/` (the emulator: ARM64 CPU through dynarmic, Mach-O loader, Objective-C runtime, libc, Foundation, UIKit, OpenGL ES, audio; `src/platform/win32` and `src/platform/sdl` are the Windows and Linux parts), `external/` (dynarmic, Boost headers, stb) and `CMakeLists.txt` |
 | `server.txt` | The server address (`host:port`) |
